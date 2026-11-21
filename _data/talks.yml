@@ -5,6 +5,9 @@ awards:
     year: 2026
     venue: "Texas, Arkansas, Oklahoma Section of APS"
     id: "honor-weinberg"
+    links:
+      - text: "APS Award Page"
+        url: "https://engage.aps.org/taoaps/honors/prizes-awards/weinberg-research-award"
 
   - title: "Outstanding Graduate of Class 2020"
     year: 2020
