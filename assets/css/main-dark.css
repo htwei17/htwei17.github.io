@@ -54,7 +54,7 @@
 /* Mixins and functions */
 /* Magnific Popup CSS */
 .mfp-counter {
-  font-family: Georgia, Times, serif;
+  font-family: "Fraunces", serif;
 }
 
 .mfp-bg {
@@ -217,7 +217,7 @@ button::-moz-focus-inner {
   color: #fff;
   font-style: normal;
   font-size: 28px;
-  font-family: Georgia, Times, serif;
+  font-family: "Fraunces", serif;
 }
 .mfp-close:hover, .mfp-close:focus {
   opacity: 1;
@@ -744,7 +744,7 @@ body {
   margin: 0;
   padding: 0;
   color: #eaeaea;
-  font-family: -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+  font-family: "Fraunces", serif;
   line-height: 1.5;
 }
 body.overflow--hidden {
@@ -760,7 +760,7 @@ h5,
 h6 {
   margin: 2em 0 0.5em;
   line-height: 1.2;
-  font-family: -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+  font-family: "Fraunces", serif;
   font-weight: bold;
 }
 
@@ -866,7 +866,7 @@ code,
 kbd,
 samp,
 pre {
-  font-family: Monaco, Consolas, "Lucida Console", monospace;
+  font-family: "Fraunces", serif;
 }
 
 pre {
@@ -943,7 +943,7 @@ figure.third figcaption {
 figcaption {
   margin-bottom: 0.5em;
   color: rgb(93.4117647059%, 93.4117647059%, 93.4117647059%);
-  font-family: Georgia, Times, serif;
+  font-family: "Fraunces", serif;
   font-size: 0.75em;
 }
 figcaption a {
@@ -1074,7 +1074,7 @@ button,
 select,
 textarea {
   box-sizing: border-box;
-  font-family: -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+  font-family: "Fraunces", serif;
 }
 
 label {
@@ -1376,7 +1376,7 @@ table {
   display: block;
   margin-bottom: 1em;
   width: 100%;
-  font-family: -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+  font-family: "Fraunces", serif;
   font-size: 0.75em;
   border-collapse: collapse;
   overflow-x: auto;
@@ -1438,7 +1438,7 @@ th {
   display: inline-block;
   margin-bottom: 0.25em;
   padding: 0.5em 1em;
-  font-family: -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+  font-family: "Fraunces", serif;
   font-size: 0.75em;
   font-weight: bold;
   text-align: center;
@@ -1632,7 +1632,7 @@ th {
   margin: 2em 0 !important; /* override*/
   padding: 1em;
   color: #eaeaea;
-  font-family: -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+  font-family: "Fraunces", serif;
   font-size: 0.75em !important;
   text-indent: initial; /* override*/
   background-color: rgb(26.3921568627%, 28.2745098039%, 31.6470588235%);
@@ -1683,7 +1683,7 @@ blockquote.notice {
   margin: 2em 0 !important; /* override*/
   padding: 1em;
   color: #eaeaea;
-  font-family: -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+  font-family: "Fraunces", serif;
   font-size: 0.75em !important;
   text-indent: initial; /* override*/
   background-color: rgb(11.6078431373%, 26.7450980392%, 30.5098039216%);
@@ -1734,7 +1734,7 @@ blockquote.notice--primary {
   margin: 2em 0 !important; /* override*/
   padding: 1em;
   color: #eaeaea;
-  font-family: -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+  font-family: "Fraunces", serif;
   font-size: 0.75em !important;
   text-indent: initial; /* override*/
   background-color: rgb(16.2352941176%, 25.4117647059%, 30.9019607843%);
@@ -1785,7 +1785,7 @@ blockquote.notice--info {
   margin: 2em 0 !important; /* override*/
   padding: 1em;
   color: #eaeaea;
-  font-family: -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+  font-family: "Fraunces", serif;
   font-size: 0.75em !important;
   text-indent: initial; /* override*/
   background-color: rgb(28.3921568627%, 23.137254902%, 16.7058823529%);
@@ -1836,7 +1836,7 @@ blockquote.notice--warning {
   margin: 2em 0 !important; /* override*/
   padding: 1em;
   color: #eaeaea;
-  font-family: -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+  font-family: "Fraunces", serif;
   font-size: 0.75em !important;
   text-indent: initial; /* override*/
   background-color: rgb(16.5490196078%, 26.1960784314%, 21.2549019608%);
@@ -1887,7 +1887,7 @@ blockquote.notice--success {
   margin: 2em 0 !important; /* override*/
   padding: 1em;
   color: #eaeaea;
-  font-family: -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+  font-family: "Fraunces", serif;
   font-size: 0.75em !important;
   text-indent: initial; /* override*/
   background-color: rgb(30.2745098039%, 20.6274509804%, 23.4509803922%);
@@ -1964,7 +1964,7 @@ blockquote.notice--danger {
   -webkit-box-pack: justify;
   -ms-flex-pack: justify;
   justify-content: space-between;
-  font-family: -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+  font-family: "Fraunces", serif;
 }
 @media (min-width: 80em) {
   .masthead__inner-wrap {
@@ -2047,7 +2047,7 @@ blockquote.notice--danger {
   max-width: 100%;
   padding-left: 1em;
   padding-right: 1em;
-  font-family: -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+  font-family: "Fraunces", serif;
   -webkit-animation: intro 0.3s both;
   animation: intro 0.3s both;
   -webkit-animation-delay: 0.3s;
@@ -2102,7 +2102,7 @@ blockquote.notice--danger {
   margin: 0;
   padding: 0;
   list-style-type: none;
-  font-family: -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+  font-family: "Fraunces", serif;
 }
 .pagination li {
   display: block;
@@ -2113,7 +2113,7 @@ blockquote.notice--danger {
   display: block;
   margin-bottom: 0.25em;
   padding: 0.5em 1em;
-  font-family: -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+  font-family: "Fraunces", serif;
   font-size: 14px;
   font-weight: bold;
   line-height: 1.5;
@@ -2154,7 +2154,7 @@ blockquote.notice--danger {
   padding: 1em 2em;
   float: left;
   width: 50%;
-  font-family: -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+  font-family: "Fraunces", serif;
   font-size: 1em;
   font-weight: bold;
   text-align: center;
@@ -2474,7 +2474,7 @@ blockquote.notice--danger {
 .nav__title {
   margin: 0;
   padding: 0.5rem 0.75rem;
-  font-family: -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+  font-family: "Fraunces", serif;
   font-size: 1em;
   font-weight: bold;
 }
@@ -2483,7 +2483,7 @@ blockquote.notice--danger {
   display: block;
   margin: 0.5rem 0;
   padding: 0.25rem 0;
-  font-family: -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+  font-family: "Fraunces", serif;
   font-size: 0.75em;
   font-weight: bold;
   text-transform: uppercase;
@@ -2494,7 +2494,7 @@ blockquote.notice--danger {
      Table of contents navigation
      ========================================================================== */
 .toc {
-  font-family: -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+  font-family: "Fraunces", serif;
   color: #7a8288;
   background-color: #252a34;
   border: 1px solid rgb(31.6078431373%, 33.1764705882%, 36.3137254902%);
@@ -2613,7 +2613,7 @@ blockquote.notice--danger {
 }
 
 .page__footer-copyright {
-  font-family: -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+  font-family: "Fraunces", serif;
   font-size: 0.6875em;
 }
 
@@ -2626,7 +2626,7 @@ blockquote.notice--danger {
   display: inline-block;
   padding-top: 5px;
   padding-bottom: 5px;
-  font-family: -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+  font-family: "Fraunces", serif;
   font-size: 0.75em;
   text-transform: uppercase;
 }
@@ -2774,7 +2774,7 @@ figure.highlight {
   margin-bottom: 1em;
   background: #263238;
   color: #eeffff;
-  font-family: Monaco, Consolas, "Lucida Console", monospace;
+  font-family: "Fraunces", serif;
   font-size: 0.75em;
   line-height: 1.8;
   border-radius: 4px;
@@ -3148,7 +3148,7 @@ body:hover .visually-hidden button {
   position: fixed;
   z-index: 20;
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+  font-family: "Fraunces", serif;
   white-space: nowrap;
 }
 
@@ -3739,7 +3739,7 @@ body {
 }
 
 .page__lead {
-  font-family: -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+  font-family: "Fraunces", serif;
   font-size: 1.25em;
 }
 
@@ -3791,12 +3791,12 @@ body {
 }
 .page__content dt {
   margin-top: 1em;
-  font-family: -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+  font-family: "Fraunces", serif;
   font-weight: bold;
 }
 .page__content dd {
   margin-left: 1em;
-  font-family: -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+  font-family: "Fraunces", serif;
   font-size: 0.75em;
 }
 .page__content .small {
@@ -3891,7 +3891,7 @@ body {
   margin: 0 auto;
   padding: 2px 5px;
   color: #fff;
-  font-family: Georgia, Times, serif;
+  font-family: "Fraunces", serif;
   font-size: 0.6875em;
   background: #000;
   text-align: right;
@@ -3942,7 +3942,7 @@ body {
 .page__meta, .comment__date {
   margin-top: 2em;
   color: rgb(93.4117647059%, 93.4117647059%, 93.4117647059%);
-  font-family: -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+  font-family: "Fraunces", serif;
   font-size: 0.75em;
 }
 .page__meta p, .comment__date p {
@@ -4260,7 +4260,7 @@ body {
 
 .archive__item-title {
   margin-bottom: 0.25em;
-  font-family: -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+  font-family: "Fraunces", serif;
   line-height: initial;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -4310,7 +4310,7 @@ body {
   margin: 0 auto;
   padding: 2px 5px;
   color: #fff;
-  font-family: Georgia, Times, serif;
+  font-family: "Fraunces", serif;
   font-size: 0.625em;
   background: #000;
   text-align: right;
@@ -4678,11 +4678,11 @@ body {
 .sidebar h5,
 .sidebar h6 {
   margin-bottom: 0;
-  font-family: -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+  font-family: "Fraunces", serif;
 }
 .sidebar p,
 .sidebar li {
-  font-family: -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+  font-family: "Fraunces", serif;
   font-size: 0.75em;
   line-height: 1.5;
 }
@@ -4804,7 +4804,7 @@ body {
 }
 
 .sidebar .author__name {
-  font-family: -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+  font-family: "Fraunces", serif;
   font-size: 1em;
 }
 
@@ -4822,7 +4822,7 @@ body {
   position: relative;
   display: table-cell;
   vertical-align: middle;
-  font-family: -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+  font-family: "Fraunces", serif;
   z-index: 20;
   cursor: pointer;
 }
