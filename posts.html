@@ -5,7 +5,6 @@ title: Posts
 permalink: /posts/
 header:
   overlay_image: /assets/images/chichen_itza.jpg
-author_profile: false
 ---
 
 <!--
@@ -34,10 +33,6 @@ Groups posts by year; each entry uses the .pub component.
 {% if post.excerpt %}
 <p class="pub__venue">{{ post.excerpt | strip_html | truncatewords: 30 }}</p>
 {% endif %}
-
-<ul class="pub__links">
-<li><a href="{{ post.url }}">Read post</a></li>
-</ul>
 
 </div>
 </article>
