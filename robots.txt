@@ -1,1 +1,4 @@
-Sitemap: https://htwei17.github.io/sitemap.xml
+User-agent: ClaudeBot
+User-agent: Claude-User
+User-agent: Claude-SearchBot
+Disallow: /
