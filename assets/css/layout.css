@@ -28,11 +28,11 @@
   .page__footer-follow li { font-size: .94rem; }
   .page__footer-copyright { font-size: .875rem; }
 
-  /* All banners share one height, with room to grow for large text. */
+  /* Full-width 320px banners at the default text size. Allow larger text to fit. */
   .page__hero--overlay {
     display: flex;
     align-items: center;
-    min-height: clamp(17.6rem, 23.2vw, 22rem);
+    min-height: 20rem;
     margin: 0;
     padding: 1.5rem 0;
     overflow-wrap: anywhere;
@@ -128,10 +128,15 @@
     height: clamp(32rem, 86vh, 70rem);
   }
 
-  /* Preserve the original size steps of the publication and talk entries. */
+  /* Posts, publications, and talks share the same responsive scale. */
   .layout--research-list .page__content { font-size: 1rem; line-height: 1.5; }
   .research-list > .pubs__group:first-child > :is(h1, h2):first-child { margin-top: 0; }
-  #posts { font-size: 1.125rem; line-height: 1.6; }
+  .research-list .pub__title > a:not(.header-link) {
+    color: inherit;
+    text-decoration: none;
+    transition-property: color;
+  }
+  .research-list .pub__title > a:not(.header-link):is(:hover, :focus-visible) { text-decoration: underline; }
 }
 
 @media screen and (min-width: 48em) {
@@ -151,7 +156,6 @@
 }
 @media screen and (max-width: 64em) {
   html { --site-width: 90%; --profile-width: 13.5rem; --column-gap: 2.6rem; }
-  .page__hero--overlay { min-height: 16rem; }
   .sidebar .author__avatar { max-width: 8rem; }
   .sidebar .author__name { font-size: 1.6875rem; }
   .sidebar .author__bio p, .sidebar .author__urls li { font-size: 1.125rem; }
@@ -181,7 +185,7 @@
 
 @media screen and (max-width: 42em) {
   html { --site-width: 89%; }
-  .page__hero--overlay { min-height: 17.04rem; padding-bottom: 2.4rem; align-items: end; }
+  .page__hero--overlay { padding-bottom: 2.4rem; align-items: end; }
   .page__hero--overlay .page__title { font-size: clamp(1.94rem, 8.4vw, 2.6rem); }
   /* Leave space for post subtitles without cropping the heading. */
   .page__hero--overlay:has(.page__lead) .page__title { font-size: clamp(1.65rem, 6.8vw, 2.2rem); }
