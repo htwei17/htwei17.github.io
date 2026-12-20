@@ -1,6 +1,7 @@
 ---
 title: "About Self"
 permalink: /
+classes: profile-home
 ---
 
 I am currently a research associate at Brookhaven National Laboratory’s [Co-design Center for Quantum Advantage (C2QA)](https://www.bnl.gov/quantumcenter/), working with [Dr. Robert Konik](https://www.bnl.gov/staff/rmk) on quantum algorithms and quantum information science. I earned my Ph.D. under [Prof. Kaden Hazzard](https://kaden.rice.edu/) in [Department of Physics & Astronomy](https://physics.rice.edu/) at Rice University in Houston, Texas. Prior to embarking on my academic journey, I completed my B.Sc. in Physics from Fudan University in Shanghai, China.
