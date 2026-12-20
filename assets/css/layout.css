@@ -132,7 +132,6 @@
   .layout--research-list .page__content { font-size: 1rem; line-height: 1.5; }
   .research-list > .pubs__group:first-child > :is(h1, h2):first-child { margin-top: 0; }
   .research-list .pub__title > a:not(.header-link) {
-    color: inherit;
     text-decoration: none;
     transition-property: color;
   }
