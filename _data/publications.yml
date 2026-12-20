@@ -14,7 +14,7 @@ preprints:
 
 journal_articles:
   - title: "Quantum Science with Arrays of Metastable Helium-3 Atoms"
-    authors: "Z. Li, R. De, R. Sivakumar, W. Huie, **H.-T. Wei**, J. D. Piel, C. H. Greene, K. R. A. Hazzard, Z. Z. Yan, and J. P. Covey"
+    authors: "Zheyuan Li, Rupsa De, Rishi Sivakumar, William Huie, **Hao-Tian Wei**, Justin D. Piel, Chris H. Greene, Kaden R. A. Hazzard, Zoe Z. Yan, and Jacob P. Covey"
     year: 2026
     type: "Journal article"
     meta: "Atomic platforms"
@@ -31,7 +31,7 @@ journal_articles:
         url: "https://quantumzeitgeist.com/quantum-helium-3-simulations-atoms/"
 
   - title: "Observation of the magnonic Dicke superradiant phase transition"
-    authors: "D. Kim, S. Dasgupta, X. Ma, J.-M. Park, **H.-T. Wei**, L. Luo, J. Doumani, X. Li, W. Yang, D. Cheng, R. H. J. Kim, H. O. Everitt, S. Kimura, H. Nojiri, J. Wang, S. Cao, M. Bamba, K. R. A. Hazzard, and J. Kono"
+    authors: "Dasom Kim, Sohail Dasgupta, Xiaoxuan Ma, Joong-Mok Park, **Hao-Tian Wei**, Xinwei Li, Liang Luo, Jacques Doumani, Wanting Yang, Di Cheng, Richard H. J. Kim, Henry O. Everitt, Shojiro Kimura, Hiroyuki Nojiri, Jigang Wang, Shixun Cao, Motoaki Bamba, Kaden R. A. Hazzard, and Junichiro Kono"
     year: 2025
     type: "Journal article"
     meta: "Collective quantum phenomena"
@@ -65,7 +65,7 @@ journal_articles:
         url: "https://github.com/htwei17/HubbardTweezer"
 
   - title: "Observation of antiferromagnetic correlations in an ultracold SU(N) Hubbard model"
-    authors: "S. Taie, E. Ibarra-García-Padilla, N. Nishizawa, Y. Takasu, Y. Kuno, **H.-T. Wei**, R. T. Scalettar, K. R. A. Hazzard, and Y. Takahashi"
+    authors: "Shintaro Taie, Eduardo Ibarra-García-Padilla, Naoki Nishizawa, Yosuke Takasu, Yoshihito Kuno, **Hao-Tian Wei**, Richard T. Scalettar, Kaden R. A. Hazzard, and Yoshiro Takahashi"
     year: 2022
     type: "Journal article"
     meta: "SU(N) quantum matter"
@@ -104,7 +104,7 @@ journal_articles:
         url: "https://www.ucdavis.edu/news/ultracold-atoms-enable-quantum-discoveries"
 
   - title: "Two-Dimensional Programmable Tweezer Arrays of Fermions"
-    authors: "Z. Z. Yan, B. M. Spar, M. L. Prichard, S. Chi, **H.-T. Wei**, E. Ibarra-García-Padilla, K. R. A. Hazzard, and W. S. Bakr"
+    authors: "Zoe Z. Yan, Benjamin M. Spar, Max L. Prichard, Sungjae Chi, **Hao-Tian Wei**, Eduardo Ibarra-García-Padilla, Kaden R. A. Hazzard, and Waseem S. Bakr"
     year: 2022
     type: "Journal article"
     meta: "Programmable tweezer arrays"
@@ -120,7 +120,7 @@ journal_articles:
         url: "https://physics.aps.org/articles/v15/s120"
 
   - title: "Universal thermodynamics of an SU(N) Fermi-Hubbard model"
-    authors: "E. Ibarra-García-Padilla, S. Dasgupta, **H.-T. Wei**, S. Taie, Y. Takahashi, R. T. Scalettar, and K. R. A. Hazzard"
+    authors: "Eduardo Ibarra-García-Padilla, Sohail Dasgupta, **Hao-Tian Wei**, Shintaro Taie, Yoshiro Takahashi, Richard T. Scalettar, and Kaden R. A. Hazzard"
     year: 2021
     type: "Journal article"
     meta: "SU(N) quantum matter"
@@ -133,7 +133,7 @@ journal_articles:
         url: "https://arxiv.org/abs/2108.04153"
 
   - title: "Phase diagram of the quantum Ising model on a triangular lattice under external field"
-    authors: "Y. D. Liao, H. Li, Z. Yan, **H.-T. Wei**, W. Li, Y. Qi, and Z. Y. Meng"
+    authors: "Yuan Da Liao, Han Li, Zheng Yan, **Hao-Tian Wei**, Wei Li, Yang Qi, and Zi Yang Meng"
     year: 2021
     type: "Journal article"
     meta: "Frustrated magnetism"
