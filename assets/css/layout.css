@@ -93,10 +93,11 @@
     object-fit: cover;
   }
   .sidebar .author__content { display: block; padding: 0; margin: 1.3rem 0 .6rem; }
-  .sidebar .author__name { font-size: 1.55rem; }
-  .sidebar .author__bio p { margin: .35rem 0; font-size: 1.12rem; }
+  .sidebar .author__name { font-size: 1.875rem; }
+  .sidebar .author__bio p { margin: .35rem 0; font-size: 1.25rem; }
   .sidebar .author__urls-wrapper { display: block; }
-  .sidebar .author__urls li { font-size: 1rem; white-space: normal; }
+  .sidebar .author__urls-wrapper button { font-size: 1.0625rem; }
+  .sidebar .author__urls li { font-size: 1.1875rem; white-space: normal; }
   .sidebar .nav__list label { font-size: 1rem; }
   .sidebar .nav__items a { display: block; padding: 0; }
   .sidebar .nav__sub-title {
@@ -145,16 +146,20 @@
 
 @media screen and (max-width: 63.9375em) {
   .sidebar .author__urls { position: relative; left: 0; right: auto; width: 100%; }
+  .sidebar .author__urls a { display: flex; align-items: baseline; }
   .sidebar .author__urls::before, .sidebar .author__urls::after { display: none; }
 }
 @media screen and (max-width: 64em) {
   html { --site-width: 90%; --profile-width: 13.5rem; --column-gap: 2.6rem; }
   .page__hero--overlay { min-height: 20rem; }
   .sidebar .author__avatar { max-width: 8rem; }
-  .sidebar .author__bio p { font-size: 1.025rem; }
+  .sidebar .author__name { font-size: 1.6875rem; }
+  .sidebar .author__bio p, .sidebar .author__urls li { font-size: 1.125rem; }
 }
 
 @media screen and (max-width: 53em) {
+  .sidebar .author__name { font-size: 1.625rem; }
+  .sidebar .author__avatar { align-self: start; }
   .masthead .greedy-nav { min-height: 4.35rem; }
   .greedy-nav .site-title { font-size: 1.32rem; }
   .page__hero--overlay .page__title { font-size: clamp(2.1rem, 6.1vw, 3.2rem); }
@@ -192,8 +197,7 @@
   }
   .sidebar .author__avatar { grid-row: span 2; }
   .sidebar .author__content, .sidebar .author__bio p { margin: 0; }
-  .sidebar .author__name { font-size: 1.35rem; }
-  .sidebar .author__bio p { font-size: 1rem; }
+  .sidebar .author__name { font-size: 1.5rem; }
   .sidebar .nav__list { margin-bottom: 0; }
   .page__content, .archive { font-size: 1.06rem; }
   .page__related .grid__item { width: 100%; margin-left: 0; }
