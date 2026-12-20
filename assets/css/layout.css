@@ -28,18 +28,14 @@
   .page__footer-follow li { font-size: .94rem; }
   .page__footer-copyright { font-size: .875rem; }
 
-  /* Use a taller image on the homepage. Long post titles can grow the banner. */
+  /* All banners share one height, with room to grow for large text. */
   .page__hero--overlay {
     display: flex;
     align-items: center;
-    min-height: clamp(15rem, 21vw, 19rem);
-    margin: 0;
-    padding: 3.6rem 0;
-    overflow-wrap: anywhere;
-  }
-  .profile-home .page__hero--overlay {
     min-height: clamp(22rem, 29vw, 27.5rem);
-    padding-block: 3.8rem;
+    margin: 0;
+    padding: 1.5rem 0;
+    overflow-wrap: anywhere;
   }
   .page__hero--overlay .page__title {
     margin: 0;
@@ -80,9 +76,16 @@
     padding-left: 0;
   }
 
-  .sidebar.sticky { position: static; max-height: none; overflow: visible; }
+  /* Keep every link reachable even when the profile is taller than the window. */
+  .sidebar.sticky {
+    position: sticky;
+    top: 1rem;
+    max-height: calc(100vh - 2rem);
+    max-height: calc(100dvh - 2rem);
+    overflow-y: auto;
+  }
   .sidebar .h-card { margin: 0; }
-  .sidebar .author__avatar { display: block; width: 100%; height: auto; }
+  .sidebar .author__avatar { display: block; width: min(100%, 10rem); height: auto; }
   .sidebar .author__avatar img {
     display: block;
     max-width: 100%;
@@ -93,7 +96,7 @@
   .sidebar .author__name { font-size: 1.55rem; }
   .sidebar .author__bio p { margin: .35rem 0; font-size: 1.12rem; }
   .sidebar .author__urls-wrapper { display: block; }
-  .sidebar .author__urls li { font-size: 1rem; }
+  .sidebar .author__urls li { font-size: 1rem; white-space: normal; }
   .sidebar .nav__items { font-size: 1.2rem; }
   .sidebar .nav__list label { font-size: .875rem; }
 
@@ -114,17 +117,6 @@
   .layout--research-list .page__content { font-size: 1rem; line-height: 1.5; }
   .research-list > .pubs__group:first-child > :is(h1, h2):first-child { margin-top: 0; }
   #posts { font-size: 1.125rem; line-height: 1.6; }
-  /* Keep the post list in a single column with the profile below it. */
-  #main:has(#posts) { max-width: 59rem; grid-template-columns: minmax(0, 1fr); row-gap: 2.5rem; }
-  #main:has(#posts) .sidebar { order: 2; }
-  :where(#main:has(#posts)) .sidebar .h-card {
-    display: grid;
-    grid-template-columns: 8.7rem minmax(0, 1fr);
-    gap: .55rem 1.6rem;
-    align-items: center;
-  }
-  #main:has(#posts) .author__avatar { grid-row: span 2; }
-  #main:has(#posts) .author__content { margin: 0; }
 }
 
 @media screen and (min-width: 48em) {
@@ -132,19 +124,19 @@
 }
 @media screen and (min-width: 64em) {
   .layout--research-list .page__content { font-size: 1.25rem; }
-  #main:has(#posts) .author__urls { width: auto; display: flex; flex-wrap: wrap; gap: .2rem 1rem; }
-  #main:has(#posts) .nav__items { display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
 }
 @media screen and (min-width: 80em) {
   .layout--research-list .page__content { font-size: 1.375rem; }
 }
 
 @media screen and (max-width: 63.9375em) {
-  .sidebar .author__urls { left: 0; right: auto; width: max-content; max-width: 88vw; }
+  .sidebar .author__urls { position: relative; left: 0; right: auto; width: 100%; }
+  .sidebar .author__urls::before, .sidebar .author__urls::after { display: none; }
 }
 @media screen and (max-width: 64em) {
   html { --site-width: 90%; --profile-width: 13.5rem; --column-gap: 2.6rem; }
-  .profile-home .page__hero--overlay { min-height: 20rem; }
+  .page__hero--overlay { min-height: 20rem; }
+  .sidebar .author__avatar { max-width: 8rem; }
   .sidebar .author__bio p { font-size: 1.025rem; }
 }
 
@@ -154,12 +146,13 @@
   .page__hero--overlay .page__title { font-size: clamp(2.1rem, 6.1vw, 3.2rem); }
   #main { grid-template-columns: minmax(0, 1fr); gap: 2.5rem; margin-block: 2.5rem 0; }
   #main > .sidebar { order: 2; }
+  body:not(.profile-home) .sidebar.sticky { position: static; max-height: none; overflow: visible; }
   #main > .page__related { order: 3; }
   .profile-home #main { grid-template-columns: 11.2rem minmax(0, 1fr); gap: 2.2rem; }
   .profile-home #main > .sidebar { order: 0; }
   :where(body:not(.profile-home)) .sidebar .h-card {
     display: grid;
-    grid-template-columns: 8.7rem minmax(0, 1fr);
+    grid-template-columns: 8rem minmax(0, 1fr);
     gap: .55rem 1.6rem;
     align-items: center;
   }
@@ -169,15 +162,17 @@
 
 @media screen and (max-width: 42em) {
   html { --site-width: 89%; }
-  .page__hero--overlay { min-height: 12.7rem; padding-block: 2.7rem; }
+  .page__hero--overlay { min-height: 21.3rem; padding-bottom: 3rem; align-items: end; }
   .page__hero--overlay .page__title { font-size: clamp(1.94rem, 8.4vw, 2.6rem); }
+  /* Leave space for post subtitles without cropping the heading. */
+  .page__hero--overlay:has(.page__lead) .page__title { font-size: clamp(1.65rem, 6.8vw, 2.2rem); }
   .page__hero--overlay .page__lead { font-size: 1rem; }
-  .profile-home .page__hero--overlay { min-height: 21.3rem; padding-block: 4.4rem 3rem; align-items: end; }
   #main { margin-top: 2rem; }
   .profile-home #main { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+  .sidebar.sticky { position: static; max-height: none; overflow: visible; }
   #main .sidebar .h-card {
     display: grid;
-    grid-template-columns: clamp(4.8rem, 22vw, 6.4rem) minmax(0, 1fr);
+    grid-template-columns: clamp(4rem, 18vw, 5.25rem) minmax(0, 1fr);
     align-items: center;
     gap: .5rem 1rem;
   }
@@ -185,7 +180,6 @@
   .sidebar .author__content, .sidebar .author__bio p { margin: 0; }
   .sidebar .author__name { font-size: 1.35rem; }
   .sidebar .author__bio p { font-size: 1rem; }
-  .sidebar .author__urls { left: auto; right: 0; }
   .sidebar .nav__list { margin-bottom: 0; }
   .page__content, .archive { font-size: 1.06rem; }
   .page__related .grid__item { width: 100%; margin-left: 0; }
