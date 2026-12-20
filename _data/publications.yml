@@ -146,11 +146,11 @@ journal_articles:
 
 theses:
   - title: "Programmable, Universal, and Efficient Quantum Simulation with Tunnel-Coupled Fermionic Atoms"
-    authors: "Haotian Wei · Rice University"
+    authors: "**Haotian Wei** · Rice University"
     year: 2026
     type: "Ph.D. thesis"
 
   - title: "Behaviors of Uniform Magnetic Susceptibility near KT Critical Temperature in Triangular-lattice Easy-axis Antiferromagnetic Systems"
-    authors: "Haotian Wei · Fudan University"
+    authors: "**Haotian Wei** · Fudan University"
     year: 2020
     type: "Bachelor's thesis"

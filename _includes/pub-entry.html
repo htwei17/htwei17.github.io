@@ -26,7 +26,7 @@ Usage: {% include pub-entry.html pub=pub %}
     <h3 class="pub__title" {% if p.id %}id="{{ p.id }}"{% endif %}>{{ p.title }}</h3>
 
     {% if p.authors %}
-    <p class="pub__authors">{{ p.authors }}</p>
+    <p class="pub__authors">{{ p.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
     {% endif %}
 
     {% if p.venue %}
