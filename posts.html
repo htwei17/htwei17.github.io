@@ -17,7 +17,7 @@ Groups posts by year; each entry uses the .pub component.
 {% for year_group in posts_by_year %}
 <section class="pubs__group" aria-labelledby="posts-{{ year_group.name }}">
 
-<h2 id="posts-{{ year_group.name }}">{{ year_group.name }}</h2>
+<h1 id="posts-{{ year_group.name }}">{{ year_group.name }}</h1>
 
 {% for post in year_group.items %}
 <article class="pub">
