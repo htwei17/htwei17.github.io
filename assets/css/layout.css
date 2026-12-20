@@ -32,7 +32,7 @@
   .page__hero--overlay {
     display: flex;
     align-items: center;
-    min-height: clamp(22rem, 29vw, 27.5rem);
+    min-height: clamp(17.6rem, 23.2vw, 22rem);
     margin: 0;
     padding: 1.5rem 0;
     overflow-wrap: anywhere;
@@ -151,7 +151,7 @@
 }
 @media screen and (max-width: 64em) {
   html { --site-width: 90%; --profile-width: 13.5rem; --column-gap: 2.6rem; }
-  .page__hero--overlay { min-height: 20rem; }
+  .page__hero--overlay { min-height: 16rem; }
   .sidebar .author__avatar { max-width: 8rem; }
   .sidebar .author__name { font-size: 1.6875rem; }
   .sidebar .author__bio p, .sidebar .author__urls li { font-size: 1.125rem; }
@@ -181,7 +181,7 @@
 
 @media screen and (max-width: 42em) {
   html { --site-width: 89%; }
-  .page__hero--overlay { min-height: 21.3rem; padding-bottom: 3rem; align-items: end; }
+  .page__hero--overlay { min-height: 17.04rem; padding-bottom: 2.4rem; align-items: end; }
   .page__hero--overlay .page__title { font-size: clamp(1.94rem, 8.4vw, 2.6rem); }
   /* Leave space for post subtitles without cropping the heading. */
   .page__hero--overlay:has(.page__lead) .page__title { font-size: clamp(1.65rem, 6.8vw, 2.2rem); }
@@ -201,4 +201,10 @@
   .sidebar .nav__list { margin-bottom: 0; }
   .page__content, .archive { font-size: 1.06rem; }
   .page__related .grid__item { width: 100%; margin-left: 0; }
+}
+
+/* Keep multiline post headings and subtitles inside the shorter phone banner. */
+@media screen and (max-width: 24em) {
+  .page__hero--overlay:has(.page__lead) { padding-block: 1rem; }
+  .page__hero--overlay:has(.page__lead) :is(.page__lead, .page__meta) { margin-top: .625rem; }
 }
