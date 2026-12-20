@@ -97,8 +97,22 @@
   .sidebar .author__bio p { margin: .35rem 0; font-size: 1.12rem; }
   .sidebar .author__urls-wrapper { display: block; }
   .sidebar .author__urls li { font-size: 1rem; white-space: normal; }
-  .sidebar .nav__items { font-size: 1.2rem; }
-  .sidebar .nav__list label { font-size: .875rem; }
+  .sidebar .nav__list label { font-size: 1rem; }
+  .sidebar .nav__items a { display: block; padding: 0; }
+  .sidebar .nav__sub-title {
+    margin: 0;
+    padding: 0;
+    font-size: 1.0625rem;
+    line-height: 1.3;
+  }
+  .sidebar .nav__items a .nav__sub-title,
+  .sidebar .nav__items .search__toggle {
+    display: flex;
+    align-items: center;
+    gap: .4em;
+    min-height: 2.75rem;
+    padding-block: .5rem;
+  }
 
   .page__content, .archive, .search-content {
     font-size: clamp(1.1rem, 1.42vw, 1.22rem);
