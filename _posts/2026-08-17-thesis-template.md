@@ -3,6 +3,8 @@ title:  "Rice University LaTeX thesis template"
 excerpt: "Updates in 2026"
 date:   2026-08-17 14:33:17 +0000
 header:
+  overlay_image: /assets/images/guang_yun.jpg
+  overlay_filter: 0.45
   teaser: /assets/images/guang_yun.jpg
 categories:
   - blog
