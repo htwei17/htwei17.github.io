@@ -184,7 +184,14 @@
 
 @media screen and (max-width: 42em) {
   html { --site-width: 89%; }
-  .page__hero--overlay { padding-bottom: 2.4rem; align-items: end; }
+  /* Short phone banners can expand to fit multiline post titles. */
+  .page__hero--overlay {
+    min-height: clamp(9rem, 42vw, 13rem);
+    min-height: clamp(9rem, min(42vw, 21svh), 13rem);
+    padding-block: 1rem;
+    align-items: end;
+  }
+  .page__hero--overlay :is(.page__lead, .page__meta) { margin-top: .625rem; }
   .page__hero--overlay .page__title { font-size: clamp(1.94rem, 8.4vw, 2.6rem); }
   /* Leave space for post subtitles without cropping the heading. */
   .page__hero--overlay:has(.page__lead) .page__title { font-size: clamp(1.65rem, 6.8vw, 2.2rem); }
@@ -206,8 +213,8 @@
   .page__related .grid__item { width: 100%; margin-left: 0; }
 }
 
-/* Keep multiline post headings and subtitles inside the shorter phone banner. */
-@media screen and (max-width: 24em) {
-  .page__hero--overlay:has(.page__lead) { padding-block: 1rem; }
-  .page__hero--overlay:has(.page__lead) :is(.page__lead, .page__meta) { margin-top: .625rem; }
+@media screen and (orientation: landscape) and (max-height: 32em) and (pointer: coarse) {
+  .page__hero--overlay { min-height: 8rem; padding-block: .875rem; }
+  .page__hero--overlay .page__title { font-size: 2rem; }
+  .page__hero--overlay :is(.page__lead, .page__meta) { margin-top: .5rem; }
 }
